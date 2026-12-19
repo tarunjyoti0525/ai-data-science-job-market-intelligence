@@ -92,4 +92,220 @@ Technical skills were extracted from job descriptions and analyzed based on thei
 
 ### 5. Company Size Analysis
 
-- Average salary
+- Average salary comparison across small, medium, and large companies.
+
+6. AI Skills Intelligence
+
+Technical skills analyzed include:
+
+Python
+
+SQL
+
+Machine Learning
+
+AWS
+
+Azure
+
+Tableau
+
+Power BI
+
+Data Engineering
+
+LLMs
+
+Generative AI
+
+Key Findings
+
+Salary Analysis
+
+Average salary by experience level:
+
+Experience Level
+
+Average Salary (USD)
+
+Entry
+
+$61,643
+
+Mid
+
+$87,793
+
+Senior
+
+$138,375
+
+Executive
+
+$199,392
+
+The analysis shows higher average salaries across the more experienced job categories.
+
+Highest average-paying job titles:
+
+Data Analytics Lead – $405,000
+
+Principal Data Engineer – $328,333
+
+Financial Data Analyst – $275,000
+
+These are dataset averages and should be interpreted with consideration for the number of records in each role.
+
+Remote Work Analysis
+
+Work Arrangement
+
+Job Records
+
+Fully Remote
+
+346
+
+On-site
+
+121
+
+Hybrid
+
+98
+
+Fully remote roles account for the largest share of records in the historical salary dataset.
+
+AI Skills Intelligence
+
+Most frequently mentioned skills in the analyzed job postings:
+
+Skill
+
+Job Postings
+
+Percentage
+
+Python
+
+11,357
+
+68.39%
+
+SQL
+
+11,051
+
+66.54%
+
+Machine Learning
+
+5,418
+
+32.62%
+
+AWS
+
+5,402
+
+32.53%
+
+Data Engineering
+
+4,363
+
+26.27%
+
+Azure
+
+3,505
+
+21.11%
+
+Tableau
+
+3,485
+
+20.99%
+
+Power BI
+
+2,952
+
+17.78%
+
+LLMs
+
+1,172
+
+7.06%
+
+Generative AI
+
+1,151
+
+6.93%
+
+Python and SQL are the most frequently mentioned skills in the analyzed job postings.
+
+Power BI Dashboard
+
+The interactive dashboard contains two pages.
+
+Page 1 – Salary & Employment Overview
+
+Median Salary
+
+Most Common Role
+
+Remote Job %
+
+Average Salary by Experience Level
+
+Top 10 Highest-Paying Job Titles
+
+Job Distribution by Work Arrangement
+
+Page 2 – Geography & AI Skills Intelligence
+
+Most Demanded Skill
+
+Highest-Paying Role
+
+Top 10 Countries by Average Salary
+
+Average Salary by Company Size
+
+Most Demanded Skills in Job Postings
+
+Project Structure
+
+AI-Data-Science-Job-Market-Intelligence/
+│
+├── Dashboard/
+│   └── AI_Job_Market_Intelligence.pbix
+│
+├── Notebook/
+│   └── AI_Job_Market_Analytics.ipynb
+│
+├── Data/
+│   ├── ds_salaries.csv
+│   └── historical_it_job_dataset_v2_privacy_safe_v6_ai_modified_candidate.csv
+│
+├── Output/
+│   ├── cleaned_salary_data.csv
+│   └── ai_skills_analysis.csv
+│
+└── README.md
+
+Business Recommendations
+
+Job seekers should prioritize Python and SQL because they appear frequently in data and AI job descriptions.
+
+Developing cloud skills such as AWS and Azure can help candidates prepare for a wider range of technical roles.
+
+Experience and specialization are important factors to consider when evaluating salary opportunities.
+
+Employers can use skill-demand insights to identify frequently requested technical capabilities.
+
+Salary comparisons should consider job title, experience, location, and company size rather than relying on a single average.
