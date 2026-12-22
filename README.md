@@ -182,6 +182,21 @@ The interactive dashboard contains two pages.
 - Average Salary by Company Size
 - Most Demanded Skills in Job Postings
 
+## How to Run the Project
+
+1. Clone or download this GitHub repository.
+2. Extract the `.7z` job-postings dataset inside the `Data` folder.
+3. Open the project in Jupyter Notebook or VS Code.
+4. Install the required Python libraries:
+
+```bash
+pip install pandas numpy matplotlib seaborn py7zr
+```
+
+5. Open `Notebook/AI_Job_Market_Analytics.ipynb`.
+6. Run the notebook cells in sequence to reproduce the analysis.
+
+**Note:** The job-postings archive is extracted by the notebook using `py7zr`.
 ## Project Structure
 
 ```text
