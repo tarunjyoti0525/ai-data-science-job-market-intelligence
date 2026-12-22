@@ -195,7 +195,7 @@ AI-Data-Science-Job-Market-Intelligence/
 │
 ├── Data/
 │   ├── ds_salaries.csv
-│   └── historical_it_job_dataset_v2_privacy_safe_v6_ai_modified_candidate.csv
+│   └── historical_it_job_dataset_v2_privacy_safe_v6_ai_modified_candidate.7z
 │
 ├── Output/
 │   ├── cleaned_salary_data.csv
@@ -203,7 +203,6 @@ AI-Data-Science-Job-Market-Intelligence/
 │
 └── README.md
 ```
-
 ## Business Recommendations
 
 1. Job seekers should prioritize Python and SQL because they appear frequently in data and AI job descriptions.
