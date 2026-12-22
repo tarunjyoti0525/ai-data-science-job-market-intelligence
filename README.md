@@ -55,7 +55,7 @@ Salary analysis uses `salary_in_usd` for consistent currency comparison.
 
 ### 2. Job Postings Dataset
 
-**File:** `historical_it_job_dataset_v2_privacy_safe_v6_ai_modified_candidate.csv`
+**File:** `historical_it_job_dataset_v2_privacy_safe_v6_ai_modified_candidate.7z`
 
 Contains job posting information, including job titles, descriptions, posting dates, company information, and job categories.
 
